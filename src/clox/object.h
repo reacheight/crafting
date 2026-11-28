@@ -23,5 +23,5 @@ ObjString* asString(Value value);
 bool isString(Value value);
 
 ObjString* copyString(const char* chars, size_t length);
-ObjString* takeString(const char* chars, size_t length);
+ObjString* takeString(char* chars, size_t length);
 void printObject(Value value);

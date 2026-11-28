@@ -73,7 +73,7 @@ ObjString* copyString(const char* chars, size_t length) {
   return allocateString(heapChars, length, hash);
 }
 
-ObjString* takeString(const char* chars, size_t length) {
+ObjString* takeString(char* chars, size_t length) {
   auto hash = hashString(chars, length);
   auto interned = tableFindString(&vm.strings, chars, length, hash);
   if (interned != nullptr) {
