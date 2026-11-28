@@ -1,6 +1,7 @@
 #pragma once
 
 #include "chunk.h"
+#include "table.h"
 #include <stdint.h>
 
 #define STACK_MAX 512
@@ -11,6 +12,7 @@ typedef struct {
   Value stack[STACK_MAX];
   Value* stackTop;
   Obj* objects;
+  Table strings;
 } VM;
 
 typedef enum {

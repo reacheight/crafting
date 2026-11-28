@@ -1,6 +1,7 @@
 #pragma once
 
 #include "value.h"
+#include <stdint.h>
 
 typedef enum {
   OBJ_STRING,
@@ -15,6 +16,7 @@ struct ObjString {
   Obj obj;
   int length;
   const char* chars;
+  uint32_t hash;
 };
 
 ObjString* asString(Value value);
